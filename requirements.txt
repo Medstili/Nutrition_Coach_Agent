@@ -1,0 +1,11 @@
+# Nutrition Coach Agent - Requirements
+# Core dependencies for the multi-agent meal planning system
+
+# Google Agent Development Kit (ADK) - Main framework for multi-agent system
+google-adk>=1.18.0
+
+# Google Generative AI - For Gemini model integration
+google-genai>=1.50.1
+
+# Environment variable management
+python-dotenv>=1.2.1

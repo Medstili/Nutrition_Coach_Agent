@@ -123,4 +123,4 @@ async def main():
         session_name="user_mohamed_001"
     )
 
-asyncio.run(main())
+asyncio.run(main())  # comment this if you are using adk web 
